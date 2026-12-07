@@ -41,15 +41,13 @@
     .coach-more{ margin-top:clamp(2rem,4vw,3rem); border-top:1px solid rgba(21,21,15,.14); border-bottom:1px solid rgba(21,21,15,.14); }
     .on-dark .coach-more{ border-color:rgba(198,167,105,.22); }
     .coach-more > summary{ display:flex; align-items:center; justify-content:space-between; gap:1rem; cursor:pointer; list-style:none;
-      padding:1.25rem 0; font-size:.72rem; letter-spacing:.3em; text-transform:uppercase; color:var(--gold-deep); }
-    .on-dark .coach-more > summary{ color:var(--gold-light); }
+      padding:1.25rem 0; font-size:.72rem; letter-spacing:.3em; text-transform:uppercase; color:var(--ink); }
+    .on-dark .coach-more > summary{ color:var(--cream); }
     .coach-more > summary::-webkit-details-marker{ display:none; }
     .coach-more > summary:focus-visible{ outline:2px solid var(--gold-deep); outline-offset:3px; }
-    .coach-more__ico{ flex:none; position:relative; width:14px; height:14px; transition:transform .35s var(--ease); }
-    .coach-more__ico::before, .coach-more__ico::after{ content:""; position:absolute; background:currentColor; }
-    .coach-more__ico::before{ top:6px; left:0; width:14px; height:1.5px; }
-    .coach-more__ico::after{ left:6px; top:0; width:1.5px; height:14px; }
-    .coach-more[open] .coach-more__ico{ transform:rotate(135deg); }
+    .coach-more__ico{ flex:none; width:9px; height:9px; margin-right:4px; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor;
+      transform:translateY(-3px) rotate(45deg); transition:transform .35s var(--ease); }
+    .coach-more[open] .coach-more__ico{ transform:translateY(2px) rotate(-135deg); }
     .coach-more .checklist{ padding-bottom:1.4rem; }
     @media (max-width:820px){ .coach-split{ grid-template-columns:1fr; } .coach-split__img{ order:-1; aspect-ratio:4/3; max-width:520px; } }
   </style>
@@ -130,26 +128,33 @@
   <!-- Mentorship -->
   <section class="on-dark pad" id="mentorship">
     <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <p class="eyebrow">Bufo &amp; 5-MeO-DMT Practitioner Mentorship</p>
-        <h2>Elevate your practice. Embody your responsibility. Become the standard.</h2>
-        <p>Serving medicine is a profound responsibility that extends far beyond the ceremony itself.
-          It requires integrity, discernment, emotional maturity, professional competence and an
-          unwavering commitment to the well-being of those you serve.</p>
-        <p>This mentorship is designed for practitioners seeking to refine their practice, navigate
-          challenges and deepen their understanding of ethical and responsible facilitation.</p>
+      <div class="coach-split">
+        <div class="sec-head" data-reveal>
+          <p class="eyebrow">Bufo &amp; 5-MeO-DMT Practitioner Mentorship</p>
+          <h2>Become the standard</h2>
+          <p>Serving medicine is a profound responsibility that extends far beyond the ceremony itself.
+            It requires integrity, discernment, emotional maturity, professional competence and an
+            unwavering commitment to the well-being of those you serve.</p>
+          <p>This mentorship is designed for practitioners seeking to refine their practice, navigate
+            challenges and deepen their understanding of ethical and responsible facilitation.</p>
+        </div>
+        <figure class="coach-split__img" data-reveal data-reveal-delay="1">
+          <img src="../assets/images/pages/retreat-jungle.webp" alt="A practitioner receiving their training certificate in the jungle" loading="lazy" />
+        </figure>
       </div>
-      <p class="eyebrow" data-reveal>Areas of Focus</p>
-      <ul class="checklist" data-reveal data-reveal-delay="1">
-        <li>Practitioner development and professional integrity</li>
-        <li>Participant screening, preparation and safety awareness</li>
-        <li>Trauma-informed facilitation principles</li>
-        <li>Navigating challenging experiences and recognizing when professional intervention is necessary</li>
-        <li>Post-ceremony integration and participant support</li>
-        <li>Professional boundaries and ethical responsibility</li>
-        <li>Practitioner self-awareness and personal development</li>
-        <li>Building an authentic, purpose-driven practice</li>
-      </ul>
+      <details class="coach-more" data-reveal>
+        <summary>Areas of Focus<span class="coach-more__ico" aria-hidden="true"></span></summary>
+        <ul class="checklist">
+          <li>Practitioner development and professional integrity</li>
+          <li>Participant screening, preparation and safety awareness</li>
+          <li>Trauma-informed facilitation principles</li>
+          <li>Navigating challenging experiences and recognizing when professional intervention is necessary</li>
+          <li>Post-ceremony integration and participant support</li>
+          <li>Professional boundaries and ethical responsibility</li>
+          <li>Practitioner self-awareness and personal development</li>
+          <li>Building an authentic, purpose-driven practice</li>
+        </ul>
+      </details>
       <p class="sec-close" data-reveal>Our mission is not simply to develop practitioners, but to elevate the
         standard of service within the medicine community.</p>
     </div>
@@ -192,26 +197,33 @@
   <!-- Liberation Coaching -->
   <section class="on-dark pad" id="liberation">
     <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <p class="eyebrow">Liberation Coaching</p>
-        <h2>Break the patterns. Reclaim your power. Live with intention.</h2>
-        <p>Rooted in the Tiger Soul Liberation Program, this personalized coaching experience is
-          designed for individuals ready to move beyond unconscious conditioning and take greater
-          ownership of their lives.</p>
-        <p>Through a holistic approach to personal development, we explore the relationship between the
-          mind, body, nervous system, environment and consciousness.</p>
+      <div class="coach-split">
+        <div class="sec-head" data-reveal>
+          <p class="eyebrow">Liberation Coaching</p>
+          <h2>Reclaim your power</h2>
+          <p>Rooted in the Tiger Soul Liberation Program, this personalized coaching experience is
+            designed for individuals ready to move beyond unconscious conditioning and take greater
+            ownership of their lives.</p>
+          <p>Through a holistic approach to personal development, we explore the relationship between the
+            mind, body, nervous system, environment and consciousness.</p>
+        </div>
+        <figure class="coach-split__img" data-reveal data-reveal-delay="1">
+          <img src="../assets/images/pages/liberation-hero.webp" alt="A woman with arms open in a sunlit garden" loading="lazy" />
+        </figure>
       </div>
-      <p class="eyebrow" data-reveal>Areas of Focus</p>
-      <ul class="checklist" data-reveal data-reveal-delay="1">
-        <li>Nervous system regulation and emotional resilience</li>
-        <li>Emotional awareness and shadow work</li>
-        <li>Mindset, neuroplasticity and belief systems</li>
-        <li>Physical well-being and environmental awareness</li>
-        <li>Relationships, communication and boundaries</li>
-        <li>Self-worth, personal responsibility and discipline</li>
-        <li>Purpose, consciousness and spiritual development</li>
-        <li>Integration, accountability and intentional living</li>
-      </ul>
+      <details class="coach-more" data-reveal>
+        <summary>Areas of Focus<span class="coach-more__ico" aria-hidden="true"></span></summary>
+        <ul class="checklist">
+          <li>Nervous system regulation and emotional resilience</li>
+          <li>Emotional awareness and shadow work</li>
+          <li>Mindset, neuroplasticity and belief systems</li>
+          <li>Physical well-being and environmental awareness</li>
+          <li>Relationships, communication and boundaries</li>
+          <li>Self-worth, personal responsibility and discipline</li>
+          <li>Purpose, consciousness and spiritual development</li>
+          <li>Integration, accountability and intentional living</li>
+        </ul>
+      </details>
       <p class="sec-close" data-reveal>You do not need to have participated in a medicine ceremony to benefit
         from Liberation Coaching. This is an invitation to move beyond survival, challenge the
         limitations of your conditioning and consciously participate in the creation of your life.</p>
