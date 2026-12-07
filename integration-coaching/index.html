@@ -32,54 +32,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/styles.css" />
-  <style>
-    /* Coaching page: three distinct offerings */
-    .paths{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(1rem,2vw,1.6rem); margin-top:clamp(2.4rem,4vw,3.4rem); }
-    .path-card{ display:flex; flex-direction:column; background:#fffdf8; border:1px solid rgba(21,21,15,.08); color:inherit;
-      box-shadow:0 22px 50px -30px rgba(15,28,20,.45); transition:transform .5s var(--ease), box-shadow .5s var(--ease); }
-    .path-card:hover{ transform:translateY(-6px); box-shadow:0 34px 64px -30px rgba(15,28,20,.55); }
-    .path-card__img{ aspect-ratio:4/3; overflow:hidden; }
-    .path-card__img img{ width:100%; height:100%; object-fit:cover; transition:transform .9s var(--ease); }
-    .path-card:hover .path-card__img img{ transform:scale(1.05); }
-    .path-card__body{ padding:1.4rem 1.4rem 1.6rem; display:flex; flex-direction:column; flex:1; }
-    .path-card__n{ font-family:var(--font-display); font-size:.95rem; color:var(--gold-deep); letter-spacing:.1em; }
-    .path-card h3{ font-size:1.45rem; line-height:1.15; margin:.35rem 0 .5rem; }
-    .path-card p{ font-size:.88rem; color:var(--ink-soft); margin:0 0 1.1rem; }
-    .path-card__go{ margin-top:auto; font-size:.66rem; letter-spacing:.24em; text-transform:uppercase; color:var(--gold-deep); }
-
-    .coach__top{ display:grid; grid-template-columns:5fr 6fr; gap:clamp(2rem,5vw,5rem); align-items:center; }
-    .coach--flip .coach__img{ order:2; }
-    .coach__img{ position:relative; margin:0; aspect-ratio:4/5; overflow:hidden; }
-    .coach__img img{ width:100%; height:100%; object-fit:cover; }
-    .coach__img::after{ content:""; position:absolute; inset:0; box-shadow:inset 0 0 0 1px rgba(198,167,105,.45); }
-    .coach__img figcaption{ position:absolute; left:1.2rem; bottom:1.1rem; z-index:1; font-size:.6rem; letter-spacing:.28em;
-      text-transform:uppercase; color:var(--gold-light); text-shadow:0 1px 8px rgba(0,0,0,.6); }
-    .coach__num{ font-family:var(--font-display); font-size:clamp(3.6rem,7vw,5.6rem); line-height:.9; color:transparent;
-      -webkit-text-stroke:1px var(--gold-deep); margin-bottom:.6rem; }
-    .on-dark .coach__num{ -webkit-text-stroke-color:var(--gold); }
-    .coach__intro h2{ font-size:clamp(1.9rem,3.4vw,2.9rem); line-height:1.08; margin:.5rem 0 1rem; }
-    .coach__intro h2 em{ font-style:italic; color:var(--gold-deep); }
-    .on-dark .coach__intro h2 em{ color:var(--gold-light); }
-    .coach__tag{ font-family:var(--font-display); font-style:italic; font-size:clamp(1.15rem,1.8vw,1.4rem); line-height:1.4;
-      color:var(--gold-deep); margin:0 0 1.4rem; }
-    .on-dark .coach__tag{ color:var(--gold-light); }
-    .coach__intro p:not(.coach__tag):not(.eyebrow){ color:var(--ink-soft); }
-    .on-dark .coach__intro p:not(.coach__tag):not(.eyebrow){ color:rgba(246,241,231,.75); }
-    .coach__focus{ margin-top:clamp(2.6rem,5vw,4rem); padding:clamp(1.6rem,3vw,2.6rem); background:#fffdf8; border:1px solid rgba(21,21,15,.1); }
-    .on-dark .coach__focus{ background:rgba(11,18,13,.35); border-color:rgba(198,167,105,.25); }
-    .coach__focus-k{ font-size:.64rem; letter-spacing:.3em; text-transform:uppercase; color:var(--gold-deep); margin:0 0 1rem; }
-    .on-dark .coach__focus-k{ color:var(--gold-light); }
-    .coach__quote{ max-width:46rem; margin:clamp(2.4rem,4.5vw,3.6rem) auto 0; padding-top:clamp(1.6rem,3vw,2.2rem);
-      border-top:1px solid rgba(163,129,63,.35); text-align:center; font-family:var(--font-display); font-style:italic;
-      font-size:clamp(1.25rem,2.1vw,1.7rem); line-height:1.45; color:var(--ink); }
-    .on-dark .coach__quote{ border-color:rgba(198,167,105,.3); color:var(--cream); }
-    .price-card .note small{ display:block; margin-top:.35rem; opacity:.8; }
-    @media (max-width:820px){
-      .paths{ grid-template-columns:1fr; max-width:26rem; margin-inline:auto; }
-      .coach__top{ grid-template-columns:1fr; }
-      .coach__img, .coach--flip .coach__img{ order:-1; max-width:460px; aspect-ratio:4/3; }
-    }
-  </style>
 </head>
 <body>
 
@@ -151,138 +103,90 @@
         <p class="muted">Tiger Soul offers private, one-on-one coaching and mentorship tailored to your
           individual needs, challenges and aspirations.</p>
       </div>
-      <div class="paths">
-        <a class="path-card" href="#mentorship" data-reveal>
-          <div class="path-card__img"><img src="../assets/images/pages/retreat-jungle.webp" alt="A practitioner receiving their training certificate in the jungle" loading="lazy" /></div>
-          <div class="path-card__body">
-            <span class="path-card__n">01</span>
-            <h3>Practitioner Mentorship</h3>
-            <p>For Bufo and 5-MeO-DMT practitioners refining their practice.</p>
-            <span class="path-card__go">Explore &rarr;</span>
-          </div>
-        </a>
-        <a class="path-card" href="#integration" data-reveal data-reveal-delay="1">
-          <div class="path-card__img"><img src="../assets/images/pages/bufo-retreat-nature.jpg" alt="Two men sharing an embrace in the jungle after ceremony" loading="lazy" style="object-position:center 30%;" /></div>
-          <div class="path-card__body">
-            <span class="path-card__n">02</span>
-            <h3>Ceremony Integration</h3>
-            <p>For turning the insights of a medicine experience into lasting change.</p>
-            <span class="path-card__go">Explore &rarr;</span>
-          </div>
-        </a>
-        <a class="path-card" href="#liberation" data-reveal data-reveal-delay="2">
-          <div class="path-card__img"><img src="../assets/images/pages/liberation-hero.webp" alt="A woman with arms open in a sunlit garden" loading="lazy" /></div>
-          <div class="path-card__body">
-            <span class="path-card__n">03</span>
-            <h3>Liberation Coaching</h3>
-            <p>For moving beyond conditioning. No ceremony required.</p>
-            <span class="path-card__go">Explore &rarr;</span>
-          </div>
-        </a>
-      </div>
     </div>
   </section>
 
-  <!-- Practitioner Mentorship -->
-  <section class="coach on-dark pad" id="mentorship">
+  <!-- Mentorship -->
+  <section class="on-dark pad" id="mentorship">
     <div class="wrap">
-      <div class="coach__top">
-        <figure class="coach__img" data-reveal>
-          <img src="../assets/images/pages/retreat-jungle.webp" alt="A practitioner receiving their training certificate in the jungle" loading="lazy" />
-          <figcaption>Practitioner Mentorship</figcaption>
-        </figure>
-        <div class="coach__intro" data-reveal data-reveal-delay="1">
-          <div class="coach__num" aria-hidden="true">01</div>
-          <p class="eyebrow">Practitioner Mentorship</p>
-          <h2>Bufo &amp; 5-MeO-DMT Practitioner <em>Mentorship</em></h2>
-          <p class="coach__tag">Elevate your practice. Embody your responsibility. Become the standard.</p>
-          <p>Serving medicine is a profound responsibility that extends far beyond the ceremony itself. It requires integrity, discernment, emotional maturity, professional competence and an unwavering commitment to the well-being of those you serve.</p>
-          <p>This mentorship is designed for practitioners seeking to refine their practice, navigate challenges and deepen their understanding of ethical and responsible facilitation.</p>
-        </div>
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Bufo &amp; 5-MeO-DMT Practitioner Mentorship</p>
+        <h2>Elevate your practice. Embody your responsibility. Become the standard.</h2>
+        <p>Serving medicine is a profound responsibility that extends far beyond the ceremony itself.
+          It requires integrity, discernment, emotional maturity, professional competence and an
+          unwavering commitment to the well-being of those you serve.</p>
+        <p>This mentorship is designed for practitioners seeking to refine their practice, navigate
+          challenges and deepen their understanding of ethical and responsible facilitation.</p>
       </div>
-      <div class="coach__focus" data-reveal>
-        <p class="coach__focus-k">Areas of Focus</p>
-        <ul class="checklist">
-          <li>Practitioner development and professional integrity</li>
-          <li>Participant screening, preparation and safety awareness</li>
-          <li>Trauma-informed facilitation principles</li>
-          <li>Navigating challenging experiences and recognizing when professional intervention is necessary</li>
-          <li>Post-ceremony integration and participant support</li>
-          <li>Professional boundaries and ethical responsibility</li>
-          <li>Practitioner self-awareness and personal development</li>
-          <li>Building an authentic, purpose-driven practice</li>
-        </ul>
-      </div>
-      <p class="coach__quote" data-reveal>Our mission is not simply to develop practitioners, but to elevate the standard of service within the medicine community.</p>
+      <p class="eyebrow" data-reveal>Areas of Focus</p>
+      <ul class="checklist" data-reveal data-reveal-delay="1">
+        <li>Practitioner development and professional integrity</li>
+        <li>Participant screening, preparation and safety awareness</li>
+        <li>Trauma-informed facilitation principles</li>
+        <li>Navigating challenging experiences and recognizing when professional intervention is necessary</li>
+        <li>Post-ceremony integration and participant support</li>
+        <li>Professional boundaries and ethical responsibility</li>
+        <li>Practitioner self-awareness and personal development</li>
+        <li>Building an authentic, purpose-driven practice</li>
+      </ul>
+      <p class="sec-close" data-reveal>Our mission is not simply to develop practitioners, but to elevate the
+        standard of service within the medicine community.</p>
     </div>
   </section>
 
-  <!-- Ceremony Integration Coaching -->
-  <section class="coach section--light pad coach--flip" id="integration">
+  <!-- Integration -->
+  <section class="section--light pad" id="integration">
     <div class="wrap">
-      <div class="coach__top">
-        <figure class="coach__img" data-reveal>
-          <img src="../assets/images/pages/bufo-retreat-nature.jpg" alt="Two men sharing an embrace in the jungle after ceremony" loading="lazy" />
-          <figcaption>Ceremony Integration</figcaption>
-        </figure>
-        <div class="coach__intro" data-reveal data-reveal-delay="1">
-          <div class="coach__num" aria-hidden="true">02</div>
-          <p class="eyebrow">Ceremony Integration Coaching</p>
-          <h2>Ceremony <em>Integration</em> Coaching</h2>
-          <p class="coach__tag">The ceremony is an experience. Integration is the practice of transformation.</p>
-          <p>A profound medicine experience can reveal new perspectives, illuminate unconscious patterns and reconnect us with aspects of ourselves we have long forgotten.</p>
-          <p>But awareness alone does not create lasting change. Integration is the process of translating those insights into the way we think, feel, communicate and live.</p>
-        </div>
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Ceremony Integration Coaching</p>
+        <h2>The ceremony is an experience. Integration is the practice of transformation.</h2>
+        <p>A profound medicine experience can reveal new perspectives, illuminate unconscious patterns
+          and reconnect us with aspects of ourselves we have long forgotten.</p>
+        <p>But awareness alone does not create lasting change. Integration is the process of
+          translating those insights into the way we think, feel, communicate and live.</p>
       </div>
-      <div class="coach__focus" data-reveal>
-        <p class="coach__focus-k">Together, We Explore</p>
-        <ul class="checklist">
-          <li>Making sense of profound or challenging experiences</li>
-          <li>Identifying limiting beliefs and unconscious patterns</li>
-          <li>Nervous system regulation and emotional awareness</li>
-          <li>Grounding spiritual insights into everyday life</li>
-          <li>Developing intentional habits and thought patterns</li>
-          <li>Strengthening relationships and personal boundaries</li>
-          <li>Reconnecting with purpose and direction</li>
-          <li>Creating sustainable change through accountability</li>
-        </ul>
-      </div>
-      <p class="coach__quote" data-reveal>The objective is not to continually pursue another transformational experience, but to embody the wisdom of the experiences you have already received.</p>
+      <p class="eyebrow" data-reveal>Together, We Explore</p>
+      <ul class="checklist" data-reveal data-reveal-delay="1">
+        <li>Making sense of profound or challenging experiences</li>
+        <li>Identifying limiting beliefs and unconscious patterns</li>
+        <li>Nervous system regulation and emotional awareness</li>
+        <li>Grounding spiritual insights into everyday life</li>
+        <li>Developing intentional habits and thought patterns</li>
+        <li>Strengthening relationships and personal boundaries</li>
+        <li>Reconnecting with purpose and direction</li>
+        <li>Creating sustainable change through accountability</li>
+      </ul>
+      <p class="sec-close" data-reveal>The objective is not to continually pursue another transformational
+        experience, but to embody the wisdom of the experiences you have already received.</p>
     </div>
   </section>
 
   <!-- Liberation Coaching -->
-  <section class="coach on-dark pad" id="liberation">
+  <section class="on-dark pad" id="liberation">
     <div class="wrap">
-      <div class="coach__top">
-        <figure class="coach__img" data-reveal>
-          <img src="../assets/images/pages/liberation-hero.webp" alt="A woman with arms open in a sunlit garden" loading="lazy" />
-          <figcaption>Liberation Coaching</figcaption>
-        </figure>
-        <div class="coach__intro" data-reveal data-reveal-delay="1">
-          <div class="coach__num" aria-hidden="true">03</div>
-          <p class="eyebrow">Liberation Coaching</p>
-          <h2><em>Liberation</em> Coaching</h2>
-          <p class="coach__tag">Break the patterns. Reclaim your power. Live with intention.</p>
-          <p>Rooted in the Tiger Soul Liberation Program, this personalized coaching experience is designed for individuals ready to move beyond unconscious conditioning and take greater ownership of their lives.</p>
-          <p>Through a holistic approach to personal development, we explore the relationship between the mind, body, nervous system, environment and consciousness.</p>
-          <p>You do not need to have participated in a medicine ceremony to benefit from Liberation Coaching.</p>
-        </div>
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Liberation Coaching</p>
+        <h2>Break the patterns. Reclaim your power. Live with intention.</h2>
+        <p>Rooted in the Tiger Soul Liberation Program, this personalized coaching experience is
+          designed for individuals ready to move beyond unconscious conditioning and take greater
+          ownership of their lives.</p>
+        <p>Through a holistic approach to personal development, we explore the relationship between the
+          mind, body, nervous system, environment and consciousness.</p>
       </div>
-      <div class="coach__focus" data-reveal>
-        <p class="coach__focus-k">Areas of Focus</p>
-        <ul class="checklist">
-          <li>Nervous system regulation and emotional resilience</li>
-          <li>Emotional awareness and shadow work</li>
-          <li>Mindset, neuroplasticity and belief systems</li>
-          <li>Physical well-being and environmental awareness</li>
-          <li>Relationships, communication and boundaries</li>
-          <li>Self-worth, personal responsibility and discipline</li>
-          <li>Purpose, consciousness and spiritual development</li>
-          <li>Integration, accountability and intentional living</li>
-        </ul>
-      </div>
-      <p class="coach__quote" data-reveal>This is an invitation to move beyond survival, challenge the limitations of your conditioning and consciously participate in the creation of your life.</p>
+      <p class="eyebrow" data-reveal>Areas of Focus</p>
+      <ul class="checklist" data-reveal data-reveal-delay="1">
+        <li>Nervous system regulation and emotional resilience</li>
+        <li>Emotional awareness and shadow work</li>
+        <li>Mindset, neuroplasticity and belief systems</li>
+        <li>Physical well-being and environmental awareness</li>
+        <li>Relationships, communication and boundaries</li>
+        <li>Self-worth, personal responsibility and discipline</li>
+        <li>Purpose, consciousness and spiritual development</li>
+        <li>Integration, accountability and intentional living</li>
+      </ul>
+      <p class="sec-close" data-reveal>You do not need to have participated in a medicine ceremony to benefit
+        from Liberation Coaching. This is an invitation to move beyond survival, challenge the
+        limitations of your conditioning and consciously participate in the creation of your life.</p>
     </div>
   </section>
 
@@ -298,22 +202,22 @@
         <article class="price-card">
           <div class="tier">Private Session</div>
           <div class="amt">$150</div>
-          <div class="note">1 session<small>60 minutes</small></div>
+          <div class="note">1 session</div>
         </article>
         <article class="price-card">
           <div class="tier">The Foundation</div>
           <div class="amt">$750</div>
-          <div class="note">5 sessions<small>$150 per session</small></div>
+          <div class="note">5 sessions</div>
         </article>
         <article class="price-card">
           <div class="tier">The Evolution</div>
           <div class="amt">$1,100</div>
-          <div class="note">8 sessions<small>$137.50 per session</small></div>
+          <div class="note">8 sessions</div>
         </article>
         <article class="price-card">
           <div class="tier">The Embodiment</div>
           <div class="amt">$1,300</div>
-          <div class="note">10 sessions<small>$130 per session</small></div>
+          <div class="note">10 sessions</div>
         </article>
       </div>
       <p class="price-plans" data-reveal data-reveal-delay="2">All prices are in USD.</p>
