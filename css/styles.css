@@ -922,6 +922,8 @@ section { position: relative; }
 .price-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(1.2rem, 2.4vw, 2rem); max-width: 780px; margin: 0 auto; }
 .price-grid--three { grid-template-columns: repeat(3, 1fr); max-width: 1000px; }
 @media (max-width: 820px) { .price-grid--three { grid-template-columns: 1fr; max-width: 26rem; } }
+/* keep amounts aligned when one card label runs to two lines */
+.price-grid--three .tier, .price-grid--rates .tier { line-height: 1.6; min-height: 3.2em; }
 .price-grid--four { grid-template-columns: repeat(4, 1fr); max-width: 1100px; }
 @media (max-width: 960px) { .price-grid--four { grid-template-columns: repeat(2, 1fr); max-width: 780px; } }
 @media (max-width: 520px) { .price-grid--four { grid-template-columns: 1fr; max-width: 26rem; } }
