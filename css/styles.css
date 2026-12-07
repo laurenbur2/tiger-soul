@@ -858,6 +858,10 @@ section { position: relative; }
 .page-hero h1 { font-size: clamp(2.1rem, 4.2vw, 3.5rem); font-weight: 300; font-style: italic; line-height: 1.06; text-shadow: 0 2px 40px rgba(8,14,10,0.5); }
 .page-hero h1 .n { font-style: normal; display: block; font-size: 0.44em; letter-spacing: 0.02em; opacity: 0.95; }
 .page-hero__sub { margin: 1.3rem auto 0; max-width: 46ch; font-size: 1.06rem; opacity: 0.94; text-shadow: 0 1px 20px rgba(8,14,10,0.6); }
+.hero-date { display: inline-flex; align-items: center; gap: 0.9em; margin: 1.3rem auto 0;
+  padding: 0.6em 1.4em; border: 1px solid var(--gold); border-radius: 999px; background: rgba(11,18,13,0.45); }
+.hero-date__k { font-family: var(--font-sans); font-size: 0.62rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-light); }
+.hero-date__v { font-family: var(--font-display); font-size: clamp(1.25rem, 2.2vw, 1.6rem); color: var(--cream); line-height: 1.1; }
 .page-hero__meta { margin-top: 1.5rem; font-size: 0.64rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--champagne); }
 .page-hero__cta { margin-top: clamp(1.6rem, 3vw, 2.4rem); }
 
