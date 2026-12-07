@@ -15,10 +15,30 @@
     toggle.setAttribute("aria-expanded", "true");
     body.classList.add("no-scroll");
     // stagger nav items via animation-delay
-    overlay.querySelectorAll(".nav-list a").forEach((a, i) => {
+    overlay.querySelectorAll(".nav-list > li > a, .nav-sub-toggle").forEach((a, i) => {
       a.style.animationDelay = 0.15 + i * 0.06 + "s";
     });
   }
+
+  /* Dropdown groups inside the menu (Offerings) */
+  overlay &&
+    overlay.querySelectorAll(".nav-sub-toggle").forEach((btn) => {
+      const sub = document.getElementById(btn.getAttribute("aria-controls"));
+      if (!sub) return;
+      const setOpen = (open) => {
+        btn.setAttribute("aria-expanded", String(open));
+        sub.classList.toggle("open", open);
+      };
+      // Open it already when the current page lives inside the group
+      const here = location.pathname.replace(/index\.html$/, "");
+      sub.querySelectorAll("a").forEach((a) => {
+        const p = new URL(a.getAttribute("href"), location.href).pathname;
+        if (p === here) setOpen(true);
+      });
+      btn.addEventListener("click", () =>
+        setOpen(btn.getAttribute("aria-expanded") !== "true")
+      );
+    });
   function closeMenu() {
     overlay.classList.remove("open");
     overlay.setAttribute("aria-hidden", "true");
