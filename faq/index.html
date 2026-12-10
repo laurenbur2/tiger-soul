@@ -84,6 +84,8 @@
       font-size:.94rem; line-height:1.7; color:var(--ink-soft); max-width:70ch;
     }
     .faq-q[open] .faq-q__a{ animation:faqIn .35s var(--ease); }
+    .faq-q__a a{ color:var(--gold-deep); text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:3px; text-decoration-thickness:1px; transition:color .2s ease; }
+    .faq-q__a a:hover{ color:var(--forest-800); }
     @keyframes faqIn{ from{ opacity:0; transform:translateY(-4px); } to{ opacity:1; transform:none; } }
     @media (prefers-reduced-motion:reduce){
       .faq-q__ico, .faq-q[open] .faq-q__a{ transition:none; animation:none; }
