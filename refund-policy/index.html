@@ -22,7 +22,7 @@
   <style>
     :root{
       --forest:#15271c; --forest-800:#203829; --ink:#232219; --ink-soft:#565046;
-      --gold:#c6a769; --gold-deep:#a3813f; --line:#e7e0d0; --paper:#fffdf8; --cream:#f6f1e7;
+      --gold:#c6a769; --gold-deep:#a3813f; --gold-light:#e6cf9d; --line:#e7e0d0; --paper:#fffdf8; --cream:#f6f1e7;
       --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
     }
     *{ box-sizing:border-box; }
@@ -33,7 +33,9 @@
 
     /* Green Shipibo banner + gold logo, same as the waiver */
     .rp-banner{ background:var(--forest) url("../assets/images/waiver-banner.png") center/cover no-repeat;
-      text-align:center; padding:2.4rem 1rem 2.1rem; }
+      text-align:center; padding:2.4rem 1rem 2.1rem; position:relative; }
+    .rp-banner::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:3px;
+      background:linear-gradient(90deg, transparent, var(--gold-deep) 12%, var(--gold-light) 50%, var(--gold-deep) 88%, transparent); }
     .rp-banner a{ display:inline-block; }
     .rp-banner img{ height:138px; width:auto; display:block; }
 
@@ -43,29 +45,43 @@
     h1{ font-family:var(--serif); font-weight:600; color:var(--forest-800); font-size:clamp(2.1rem,4.6vw,3rem);
       line-height:1.08; margin:0 0 .6rem; }
     .lead{ font-style:italic; color:var(--ink-soft); font-size:1.14rem; line-height:1.55; margin:0; max-width:60ch; }
-    .rule{ border:none; border-top:1px solid var(--line); margin:1.6rem 0 1.8rem; }
+    .rule{ border:none; height:1px; margin:1.7rem 0 1.9rem; position:relative; overflow:visible;
+      background:linear-gradient(90deg, var(--gold-deep), rgba(198,167,105,.35) 60%, transparent); }
+    .rule::after{ content:""; position:absolute; left:0; top:50%; width:7px; height:7px; background:var(--gold);
+      transform:translate(0,-50%) rotate(45deg); box-shadow:0 0 0 3px var(--paper); }
 
     h2{ font-family:var(--serif); font-weight:600; color:var(--forest-800); font-size:1.5rem; line-height:1.2;
       margin:2.2rem 0 .55rem; display:flex; align-items:baseline; gap:.55rem; }
-    h2 .n{ color:var(--gold-deep); font-weight:500; font-size:.95em; flex:none; }
+    h2{ align-items:center; }
+    h2 .n{ flex:none; color:var(--gold-deep); font-weight:600; }
     p{ margin:0 0 .85rem; }
     .muted{ color:var(--ink-soft); }
     a{ color:var(--gold-deep); }
 
     /* Refund schedule */
-    .tiers{ list-style:none; padding:0; margin:1.3rem 0 .4rem; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+    .tiers{ list-style:none; padding:0; margin:1.3rem 0 .4rem; border:1px solid var(--gold); border-radius:16px; overflow:hidden;
+      box-shadow:0 22px 40px -26px rgba(15,28,20,.55), 0 4px 10px -6px rgba(15,28,20,.25); }
     .tier{ display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:1rem; align-items:center;
-      padding:1.05rem 1.4rem; border-top:1px solid var(--line); background:#fff; }
+      padding:1.05rem 1.4rem 1.05rem 2.3rem; border-top:1px solid rgba(198,167,105,.35); background:linear-gradient(180deg,#fff,#fdf9f0); position:relative; }
+    .tier::before{ content:""; position:absolute; left:1.1rem; top:50%; width:6px; height:6px; background:var(--gold); transform:translateY(-50%) rotate(45deg); }
     .tier:first-child{ border-top:none; }
     .tier__when{ font-family:var(--sans); font-size:.98rem; color:var(--ink); line-height:1.4; }
     .tier__when small{ display:block; font-size:.8rem; color:var(--ink-soft); margin-top:.15rem; }
     .tier__amt{ text-align:right; font-family:var(--serif); font-weight:600; font-size:1.45rem; color:var(--forest-800); line-height:1.15; }
     .tier__amt small{ display:block; font-family:var(--sans); font-weight:400; font-size:.74rem; letter-spacing:.06em; color:var(--ink-soft); }
-    .tier--deposit{ background:var(--forest); }
+    .tier--deposit{ background:var(--forest) url("../assets/images/waiver-banner.png") center/cover; border-bottom:1px solid var(--gold); }
+    .tier--deposit::before{ display:none; }
+    .tier--deposit{ padding-top:1.5rem; padding-bottom:1.5rem; }
+    .tier--deposit .tier__when{ font-family:var(--serif); font-weight:600; font-size:1.45rem; line-height:1.15; }
+    .tier--deposit .tier__amt{ color:var(--gold-light) !important; letter-spacing:.01em; }
     .tier--deposit .tier__when, .tier--deposit .tier__amt{ color:#f6f1e7; }
     .tier--deposit .tier__when small, .tier--deposit .tier__amt small{ color:var(--gold); }
 
-    .example{ margin:1.4rem 0 0; padding:1.3rem 1.5rem; background:var(--cream); border:1px solid var(--line); border-radius:14px; }
+    .example{ margin:1.4rem 0 0; padding:1.3rem 1.5rem 1.3rem 1.7rem; border-radius:14px; position:relative; overflow:hidden;
+      background:linear-gradient(135deg,#fbf5e8,#f3ead6); border:1px solid rgba(198,167,105,.55);
+      box-shadow:inset 0 1px 0 #fff, 0 14px 28px -22px rgba(15,28,20,.45); }
+    .example::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:4px;
+      background:linear-gradient(180deg,var(--gold-light),var(--gold-deep)); }
     .example p:last-child{ margin-bottom:0; }
     .example .eyebrow{ margin-bottom:.4rem; }
 
@@ -77,8 +93,11 @@
     .btn--line{ border:1px solid var(--gold-deep); color:var(--gold-deep); }
     .btn--line:hover{ background:var(--gold-deep); color:#fff; }
 
-    .footer-line{ text-align:center; font-family:var(--sans); font-size:.72rem; letter-spacing:.14em;
-      text-transform:uppercase; color:var(--gold-deep); padding:1.6rem 1rem 2.2rem; }
+    .footer-line{ text-align:center; font-family:var(--sans); font-size:.72rem; letter-spacing:.18em;
+      text-transform:uppercase; color:var(--gold); padding:1.3rem 1rem; margin-top:2.4rem; position:relative;
+      background:var(--forest) url("../assets/images/waiver-banner.png") center/cover; }
+    .footer-line::before{ content:""; position:absolute; left:0; right:0; top:0; height:2px;
+      background:linear-gradient(90deg, transparent, var(--gold-deep) 12%, var(--gold-light) 50%, var(--gold-deep) 88%, transparent); }
 
     @media (max-width:560px){
       .rp-banner img{ height:104px; } body{ font-size:1.06rem; } h2{ font-size:1.3rem; }
@@ -88,21 +107,29 @@
     /* Print / PDF: one clean letter page */
     @page{ size:Letter; margin:0; }
     @media print{
-      html,body{ background:#fff; font-size:10.6pt; }
+      html,body{ background:#fff; font-size:10.3pt; }
+      .closing{ margin-top:.9rem !important; }
       .sheet{ max-width:none; box-shadow:none; }
       .rp-banner{ padding:1.5rem 1rem 1.3rem; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-      .rp-banner img{ height:92px; }
-      .rp-body{ padding:1.6rem 3.2rem 0; }
+      .rp-banner img{ height:84px; }
+      .rp-body{ padding:1.7rem 3.2rem 0; }
       h1{ font-size:2.1rem; } .lead{ font-size:1.05rem; }
-      h2{ font-size:1.22rem; margin:1.15rem 0 .35rem; }
+      h2{ font-size:1.2rem; margin:1.05rem 0 .35rem; }
       .rule{ margin:1rem 0 1.1rem; }
       p{ margin-bottom:.55rem; }
       .tiers{ margin:.8rem 0 .2rem; }
-      .tier{ padding:.6rem 1.1rem; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-      .tier__amt{ font-size:1.2rem; }
+      .tier__amt, .tier--deposit .tier__when{ font-size:1.2rem; }
+      .tier.tier--deposit{ padding-top:1.3rem; padding-bottom:1.3rem; }
       .example{ padding:.8rem 1.1rem; margin-top:.9rem; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
       .actions{ display:none; }
-      .footer-line{ padding:1.1rem 1rem 1.2rem; }
+      /* Preview renders soft shadows as grey blocks: use crisp gold lines for depth instead */
+      *, *::before, *::after{ box-shadow:none !important; }
+      .rule::after{ outline:3px solid var(--paper); }
+      .footer-line{ padding:.9rem 1rem; margin-top:1.2rem; position:absolute; left:0; right:0; bottom:0; }
+      .sheet{ min-height:11in; position:relative; }
+      *{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .tier{ padding:.6rem 1.1rem .6rem 2.1rem; }
+      .rule{ margin:1rem 0 1.15rem; }
       .tier, .example, h2{ break-inside:avoid; }
     }
   </style>
@@ -114,13 +141,13 @@
     <div class="rp-body">
       <p class="eyebrow">Retreats, programs &amp; trainings</p>
       <h1>Refund Policy</h1>
-      <p class="lead">We plan each program months ahead and commit to venues, staff and medicine on your behalf. This policy applies to every participant. Please read it before you make a payment.</p>
+      <p class="lead">This policy applies to every retreat, program and training.</p>
       <hr class="rule" />
 
       <h2><span class="n">1.</span> At a glance</h2>
       <ul class="tiers">
         <li class="tier tier--deposit">
-          <span class="tier__when">Your deposit<small>At any time</small></span>
+          <span class="tier__when">Your deposit</span>
           <span class="tier__amt">Non-refundable</span>
         </li>
         <li class="tier">
@@ -137,21 +164,25 @@
         </li>
       </ul>
 
-      <h2><span class="n">2.</span> Your deposit</h2>
+      <h2><span class="n">2.</span> When payment is due</h2>
+      <p>Your deposit is paid when you book. The full balance of your program is due no later than 30 days before the start date.</p>
+      <p>If your balance is not paid in full by then, your place may be given to someone else. What you have paid will not be refunded, but it will be transferred to the next available training or retreat.</p>
+
+      <h2><span class="n">3.</span> Your deposit</h2>
       <p>Your deposit holds your place. It is non-refundable from the moment it is paid, because we use it to secure your spot with the venue and begin planning for you.</p>
 
-      <h2><span class="n">3.</span> Payments beyond the deposit</h2>
+      <h2><span class="n">4.</span> Payments beyond the deposit</h2>
       <p>Any amount you have paid on top of the deposit is refunded according to how far from the program start date you cancel. If you cancel 90 days or more before the start date, all of it comes back to you. Between 89 and 31 days, half of it does. Within 30 days of the start date, we are no longer able to offer a refund.</p>
 
       <div class="example">
         <p class="eyebrow">An example</p>
-        <p>You have paid $2,500 toward a program, including a $500 deposit. If you cancel 60 days before the start date, the deposit is kept and you receive 50% of the remaining $2,000, a refund of $1,000.</p>
+        <p>You have paid $4,500 toward a program, including the $1,500 deposit. If you cancel 60 days before the start date, the deposit is kept and you receive 50% of the remaining $3,000, a refund of $1,500.</p>
       </div>
 
-      <h2><span class="n">4.</span> How to cancel</h2>
+      <h2><span class="n">5.</span> How to cancel</h2>
       <p>Send your cancellation in writing to <a href="mailto:hello@tigersoulretreats.com">hello@tigersoulretreats.com</a>. We count the days from the date we receive your email.</p>
 
-      <p class="muted" style="margin-top:1.6rem"><em>Questions about this policy? Write to us before you pay and we will walk you through it.</em></p>
+      <p class="muted closing" style="margin-top:1.6rem"><em>Questions about this policy? Write to us before you pay and we will walk you through it.</em></p>
 
       <div class="actions">
         <a class="btn btn--gold" href="Tiger-Soul-Refund-Policy.pdf" download>Download PDF</a>
