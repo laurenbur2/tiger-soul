@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3EEG8JDCWM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3EEG8JDCWM');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refund Policy | Tiger Soul</title>
+  <meta name="description" content="Tiger Soul's refund policy for retreats, programs and trainings: deposits, cancellation windows and how to cancel." />
+  <link rel="canonical" href="https://www.tigersoulretreats.com/refund-policy/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/logo/favicon-32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --forest:#15271c; --forest-800:#203829; --ink:#232219; --ink-soft:#565046;
+      --gold:#c6a769; --gold-deep:#a3813f; --line:#e7e0d0; --paper:#fffdf8; --cream:#f6f1e7;
+      --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    }
+    *{ box-sizing:border-box; }
+    html,body{ margin:0; background:#ece5d6; }
+    body{ font-family:var(--serif); color:var(--ink); font-size:1.16rem; line-height:1.62; -webkit-font-smoothing:antialiased; }
+
+    .sheet{ max-width:840px; margin:0 auto; background:var(--paper); box-shadow:0 40px 90px -55px rgba(15,28,20,.55); }
+
+    /* Green Shipibo banner + gold logo, same as the waiver */
+    .rp-banner{ background:var(--forest) url("../assets/images/waiver-banner.png") center/cover no-repeat;
+      text-align:center; padding:2.4rem 1rem 2.1rem; }
+    .rp-banner a{ display:inline-block; }
+    .rp-banner img{ height:138px; width:auto; display:block; }
+
+    .rp-body{ padding:clamp(2rem,5.5vw,3.8rem); }
+
+    .eyebrow{ font-family:var(--sans); font-size:.72rem; letter-spacing:.22em; text-transform:uppercase; color:var(--gold-deep); margin:0 0 .6rem; }
+    h1{ font-family:var(--serif); font-weight:600; color:var(--forest-800); font-size:clamp(2.1rem,4.6vw,3rem);
+      line-height:1.08; margin:0 0 .6rem; }
+    .lead{ font-style:italic; color:var(--ink-soft); font-size:1.14rem; line-height:1.55; margin:0; max-width:60ch; }
+    .rule{ border:none; border-top:1px solid var(--line); margin:1.6rem 0 1.8rem; }
+
+    h2{ font-family:var(--serif); font-weight:600; color:var(--forest-800); font-size:1.5rem; line-height:1.2;
+      margin:2.2rem 0 .55rem; display:flex; align-items:baseline; gap:.55rem; }
+    h2 .n{ color:var(--gold-deep); font-weight:500; font-size:.95em; flex:none; }
+    p{ margin:0 0 .85rem; }
+    .muted{ color:var(--ink-soft); }
+    a{ color:var(--gold-deep); }
+
+    /* Refund schedule */
+    .tiers{ list-style:none; padding:0; margin:1.3rem 0 .4rem; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+    .tier{ display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:1rem; align-items:center;
+      padding:1.05rem 1.4rem; border-top:1px solid var(--line); background:#fff; }
+    .tier:first-child{ border-top:none; }
+    .tier__when{ font-family:var(--sans); font-size:.98rem; color:var(--ink); line-height:1.4; }
+    .tier__when small{ display:block; font-size:.8rem; color:var(--ink-soft); margin-top:.15rem; }
+    .tier__amt{ text-align:right; font-family:var(--serif); font-weight:600; font-size:1.45rem; color:var(--forest-800); line-height:1.15; }
+    .tier__amt small{ display:block; font-family:var(--sans); font-weight:400; font-size:.74rem; letter-spacing:.06em; color:var(--ink-soft); }
+    .tier--deposit{ background:var(--forest); }
+    .tier--deposit .tier__when, .tier--deposit .tier__amt{ color:#f6f1e7; }
+    .tier--deposit .tier__when small, .tier--deposit .tier__amt small{ color:var(--gold); }
+
+    .example{ margin:1.4rem 0 0; padding:1.3rem 1.5rem; background:var(--cream); border:1px solid var(--line); border-radius:14px; }
+    .example p:last-child{ margin-bottom:0; }
+    .example .eyebrow{ margin-bottom:.4rem; }
+
+    .actions{ display:flex; flex-wrap:wrap; gap:.8rem; margin-top:2.6rem; }
+    .btn{ display:inline-block; padding:1em 2.2em; border-radius:999px; text-decoration:none; font-family:var(--sans);
+      font-size:.76rem; font-weight:500; letter-spacing:.2em; text-transform:uppercase; transition:background .3s ease,color .3s ease; }
+    .btn--gold{ background:var(--gold); color:var(--forest); }
+    .btn--gold:hover{ background:var(--gold-deep); color:#fff; }
+    .btn--line{ border:1px solid var(--gold-deep); color:var(--gold-deep); }
+    .btn--line:hover{ background:var(--gold-deep); color:#fff; }
+
+    .footer-line{ text-align:center; font-family:var(--sans); font-size:.72rem; letter-spacing:.14em;
+      text-transform:uppercase; color:var(--gold-deep); padding:1.6rem 1rem 2.2rem; }
+
+    @media (max-width:560px){
+      .rp-banner img{ height:104px; } body{ font-size:1.06rem; } h2{ font-size:1.3rem; }
+      .tier{ grid-template-columns:1fr; gap:.3rem; } .tier__amt{ text-align:left; }
+    }
+
+    /* Print / PDF: one clean letter page */
+    @page{ size:Letter; margin:0; }
+    @media print{
+      html,body{ background:#fff; font-size:10.6pt; }
+      .sheet{ max-width:none; box-shadow:none; }
+      .rp-banner{ padding:1.5rem 1rem 1.3rem; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .rp-banner img{ height:92px; }
+      .rp-body{ padding:1.6rem 3.2rem 0; }
+      h1{ font-size:2.1rem; } .lead{ font-size:1.05rem; }
+      h2{ font-size:1.22rem; margin:1.15rem 0 .35rem; }
+      .rule{ margin:1rem 0 1.1rem; }
+      p{ margin-bottom:.55rem; }
+      .tiers{ margin:.8rem 0 .2rem; }
+      .tier{ padding:.6rem 1.1rem; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .tier__amt{ font-size:1.2rem; }
+      .example{ padding:.8rem 1.1rem; margin-top:.9rem; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .actions{ display:none; }
+      .footer-line{ padding:1.1rem 1rem 1.2rem; }
+      .tier, .example, h2{ break-inside:avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="rp-banner"><a href="/"><img src="../assets/images/logo/logo-full-alpha.png" alt="Tiger Soul Retreats" /></a></div>
+
+    <div class="rp-body">
+      <p class="eyebrow">Retreats, programs &amp; trainings</p>
+      <h1>Refund Policy</h1>
+      <p class="lead">We plan each program months ahead and commit to venues, staff and medicine on your behalf. This policy applies to every participant. Please read it before you make a payment.</p>
+      <hr class="rule" />
+
+      <h2><span class="n">1.</span> At a glance</h2>
+      <ul class="tiers">
+        <li class="tier tier--deposit">
+          <span class="tier__when">Your deposit<small>At any time</small></span>
+          <span class="tier__amt">Non-refundable</span>
+        </li>
+        <li class="tier">
+          <span class="tier__when">90 days or more before the start date</span>
+          <span class="tier__amt">100% refund<small>of payments beyond the deposit</small></span>
+        </li>
+        <li class="tier">
+          <span class="tier__when">89 to 31 days before the start date</span>
+          <span class="tier__amt">50% refund<small>of payments beyond the deposit</small></span>
+        </li>
+        <li class="tier">
+          <span class="tier__when">30 days or less before the start date</span>
+          <span class="tier__amt">No refund</span>
+        </li>
+      </ul>
+
+      <h2><span class="n">2.</span> Your deposit</h2>
+      <p>Your deposit holds your place. It is non-refundable from the moment it is paid, because we use it to secure your spot with the venue and begin planning for you.</p>
+
+      <h2><span class="n">3.</span> Payments beyond the deposit</h2>
+      <p>Any amount you have paid on top of the deposit is refunded according to how far from the program start date you cancel. If you cancel 90 days or more before the start date, all of it comes back to you. Between 89 and 31 days, half of it does. Within 30 days of the start date, we are no longer able to offer a refund.</p>
+
+      <div class="example">
+        <p class="eyebrow">An example</p>
+        <p>You have paid $2,500 toward a program, including a $500 deposit. If you cancel 60 days before the start date, the deposit is kept and you receive 50% of the remaining $2,000, a refund of $1,000.</p>
+      </div>
+
+      <h2><span class="n">4.</span> How to cancel</h2>
+      <p>Send your cancellation in writing to <a href="mailto:hello@tigersoulretreats.com">hello@tigersoulretreats.com</a>. We count the days from the date we receive your email.</p>
+
+      <p class="muted" style="margin-top:1.6rem"><em>Questions about this policy? Write to us before you pay and we will walk you through it.</em></p>
+
+      <div class="actions">
+        <a class="btn btn--gold" href="Tiger-Soul-Refund-Policy.pdf" download>Download PDF</a>
+        <a class="btn btn--line" href="/contact/">Contact us</a>
+      </div>
+    </div>
+
+    <div class="footer-line">Tiger Soul Retreats &middot; tigersoulretreats.com</div>
+  </div>
+</body>
+</html>
